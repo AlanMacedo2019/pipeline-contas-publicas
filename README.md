@@ -1,4 +1,4 @@
-# O balanço dos estados fecha?
+# A liquidez dos estados muda conforme a conta
 Pipeline de dados contábeis públicos (DCA/Siconfi) das 27 UFs.
 
 ```mermaid
