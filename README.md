@@ -21,7 +21,7 @@ Para atualizar dados já baixados: `python src/ingest.py --force`.
 ## Limitações
 Dados declarados pelos próprios entes e sujeitos a retificação. Projeto pessoal, sem vínculo institucional.
 ## Resultado
-![Liquidez total x financeira](docs/total_x_financeira.png)
+![Liquidez total x financeira](docs/painel.png)
 
 ## Critério de materialidade
 Uma UF entra no comparativo quando Financeiro + Permanente difere do total em até 0,1%.

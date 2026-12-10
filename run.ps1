@@ -12,3 +12,4 @@ else { Step @('src/ingest.py') }
 Step @('src/transform.py')
 Step @('src/report.py')
 Step @('src/liquidez.py')
+Step @('src/painel.py')
